@@ -1,0 +1,12 @@
+{
+    "confidence_threshold": 0.5,
+    "loitering_threshold": 30,
+    "alert_frequency": 2,
+    "audio_alerts": true,
+    "use_large_model": true,
+    "show_overlays": true,
+    "camera_sources": [
+        0,
+        1
+    ]
+}
