@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.db
+license_plates_DB.db
+*.pt
+.vscode/
+.idea/
+*.log
